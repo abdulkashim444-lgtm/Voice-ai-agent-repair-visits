@@ -1,0 +1,7 @@
+langgraph>=0.2
+langchain-core>=0.3
+pydantic>=2
+# optional, only if you use them:
+# langchain-openai   (for OPENAI_API_KEY extraction)
+# pymongo            (for MONGO_URL)
+# psycopg2-binary    (for DATABASE_URL / PostgreSQL)

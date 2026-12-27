@@ -1,0 +1,1092 @@
+{
+  "call_transcripts": [
+    {
+      "created_at": "2026-12-27T15:07:49.001436+00:00",
+      "visit_id": "V1",
+      "customer": "Priya Sharma",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Priya Sharma, main Shramii home service se bol raha hoon. Kal aapke AC ki visit 09:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "AC cooling nahi kar raha hai, ghar petrol pump ke paas hai, subah 9 baje aa jana"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 09:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "AC cooling nahi kar raha hai",
+        "landmark": "ghar petrol pump ke paas hai",
+        "preferred_slot": "09:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.042432+00:00",
+      "visit_id": "V2",
+      "customer": "Amit Verma",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Amit Verma, main Shramii home service se bol raha hoon. Kal aapke Fridge ki visit 11:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "Fridge me awaaz aa rahi hai, landmark hai City Mall, 11 baje theek hai"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 11:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "Fridge me awaaz aa rahi hai",
+        "landmark": "landmark hai City Mall",
+        "preferred_slot": "11:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.082952+00:00",
+      "visit_id": "V3",
+      "customer": "Sunita Devi",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Sunita Devi, main Shramii home service se bol raha hoon. Kal aapke AC ki visit 13:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "agent",
+          "text": "Theek hai, aapki visit cancel kar di gayi hai. Dobara booking ke liye aap kabhi bhi call kar sakte hain."
+        }
+      ],
+      "extracted_json": null,
+      "response": "cancelled"
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.126652+00:00",
+      "visit_id": "V4",
+      "customer": "Rahul Singh",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Rahul Singh, main Shramii home service se bol raha hoon. Kal aapke Washing machine ki visit 09:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "Washing machine ka drum nahi ghoom raha, school ke saamne wala ghar hai, 9 baje"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 09:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "Washing machine ka drum nahi ghoom raha",
+        "landmark": "school ke saamne wala ghar hai",
+        "preferred_slot": "09:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.167674+00:00",
+      "visit_id": "V5",
+      "customer": "Kavita Patel",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Kavita Patel, main Shramii home service se bol raha hoon. Kal aapke RO purifier ki visit 11:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "RO se paani slow aa raha hai, bus stand ke paas, dopahar 1 baje aa sakte ho"
+        },
+        {
+          "speaker": "agent",
+          "text": "Koi baat nahi, hum visit reschedule kar dete hain. Aapko kaunsa time sahi rahega?"
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 13:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "RO se paani slow aa raha hai",
+        "landmark": "bus stand ke paas",
+        "preferred_slot": "13:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "reschedule"
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.208236+00:00",
+      "visit_id": "V6",
+      "customer": "Mohd Faizan",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Mohd Faizan, main Shramii home service se bol raha hoon. Kal aapke Washing machine ki visit 13:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "agent",
+          "text": "Call ka koi jawab nahi mila. Hum ek baar phir try karenge, aur SMS par bhi details bhej denge."
+        }
+      ],
+      "extracted_json": null,
+      "response": "no_answer"
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.248670+00:00",
+      "visit_id": "V7",
+      "customer": "Anjali Gupta",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Anjali Gupta, main Shramii home service se bol raha hoon. Kal aapke TV ki visit 09:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "TV screen par line aa rahi hai, mandir ke bagal me ghar hai, 9 baje"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 09:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "TV screen par line aa rahi hai",
+        "landmark": "mandir ke bagal me ghar hai",
+        "preferred_slot": "09:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.289218+00:00",
+      "visit_id": "V8",
+      "customer": "Vikash Kumar",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Vikash Kumar, main Shramii home service se bol raha hoon. Kal aapke Geyser ki visit 11:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "Geyser garam nahi kar raha, railway station ke paas, 11 baje"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 11:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "Geyser garam nahi kar raha",
+        "landmark": "railway station ke paas",
+        "preferred_slot": "11:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.331252+00:00",
+      "visit_id": "V9",
+      "customer": "Neha Joshi",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Neha Joshi, main Shramii home service se bol raha hoon. Kal aapke TV ki visit 13:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "agent",
+          "text": "Theek hai, aapki visit cancel kar di gayi hai. Dobara booking ke liye aap kabhi bhi call kar sakte hain."
+        }
+      ],
+      "extracted_json": null,
+      "response": "cancelled"
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.375384+00:00",
+      "visit_id": "V10",
+      "customer": "Deepak Yadav",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Deepak Yadav, main Shramii home service se bol raha hoon. Kal aapke Fridge ki visit 15:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "Fridge thanda nahi kar raha, hospital ke peeche, 3 baje"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 15:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "Fridge thanda nahi kar raha",
+        "landmark": "hospital ke peeche",
+        "preferred_slot": "15:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:08:15.875263+00:00",
+      "visit_id": "V1",
+      "customer": "Priya Sharma",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Priya Sharma, main Shramii home service se bol raha hoon. Kal aapke AC ki visit 09:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "AC cooling nahi kar raha hai, ghar petrol pump ke paas hai, subah 9 baje aa jana"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 09:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "AC cooling nahi kar raha hai",
+        "landmark": "ghar petrol pump ke paas hai",
+        "preferred_slot": "09:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:08:15.918401+00:00",
+      "visit_id": "V2",
+      "customer": "Amit Verma",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Amit Verma, main Shramii home service se bol raha hoon. Kal aapke Fridge ki visit 11:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "Fridge me awaaz aa rahi hai, landmark hai City Mall, 11 baje theek hai"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 11:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "Fridge me awaaz aa rahi hai",
+        "landmark": "landmark hai City Mall",
+        "preferred_slot": "11:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:08:15.960411+00:00",
+      "visit_id": "V3",
+      "customer": "Sunita Devi",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Sunita Devi, main Shramii home service se bol raha hoon. Kal aapke AC ki visit 13:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "agent",
+          "text": "Theek hai, aapki visit cancel kar di gayi hai. Dobara booking ke liye aap kabhi bhi call kar sakte hain."
+        }
+      ],
+      "extracted_json": null,
+      "response": "cancelled"
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.002123+00:00",
+      "visit_id": "V4",
+      "customer": "Rahul Singh",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Rahul Singh, main Shramii home service se bol raha hoon. Kal aapke Washing machine ki visit 09:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "Washing machine ka drum nahi ghoom raha, school ke saamne wala ghar hai, 9 baje"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 09:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "Washing machine ka drum nahi ghoom raha",
+        "landmark": "school ke saamne wala ghar hai",
+        "preferred_slot": "09:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.042464+00:00",
+      "visit_id": "V5",
+      "customer": "Kavita Patel",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Kavita Patel, main Shramii home service se bol raha hoon. Kal aapke RO purifier ki visit 11:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "RO se paani slow aa raha hai, bus stand ke paas, dopahar 1 baje aa sakte ho"
+        },
+        {
+          "speaker": "agent",
+          "text": "Koi baat nahi, hum visit reschedule kar dete hain. Aapko kaunsa time sahi rahega?"
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 13:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "RO se paani slow aa raha hai",
+        "landmark": "bus stand ke paas",
+        "preferred_slot": "13:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "reschedule"
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.083821+00:00",
+      "visit_id": "V6",
+      "customer": "Mohd Faizan",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Mohd Faizan, main Shramii home service se bol raha hoon. Kal aapke Washing machine ki visit 13:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "agent",
+          "text": "Call ka koi jawab nahi mila. Hum ek baar phir try karenge, aur SMS par bhi details bhej denge."
+        }
+      ],
+      "extracted_json": null,
+      "response": "no_answer"
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.126015+00:00",
+      "visit_id": "V7",
+      "customer": "Anjali Gupta",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Anjali Gupta, main Shramii home service se bol raha hoon. Kal aapke TV ki visit 09:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "TV screen par line aa rahi hai, mandir ke bagal me ghar hai, 9 baje"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 09:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "TV screen par line aa rahi hai",
+        "landmark": "mandir ke bagal me ghar hai",
+        "preferred_slot": "09:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.168138+00:00",
+      "visit_id": "V8",
+      "customer": "Vikash Kumar",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Vikash Kumar, main Shramii home service se bol raha hoon. Kal aapke Geyser ki visit 11:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "Geyser garam nahi kar raha, railway station ke paas, 11 baje"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 11:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "Geyser garam nahi kar raha",
+        "landmark": "railway station ke paas",
+        "preferred_slot": "11:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.208969+00:00",
+      "visit_id": "V9",
+      "customer": "Neha Joshi",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Neha Joshi, main Shramii home service se bol raha hoon. Kal aapke TV ki visit 13:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "agent",
+          "text": "Theek hai, aapki visit cancel kar di gayi hai. Dobara booking ke liye aap kabhi bhi call kar sakte hain."
+        }
+      ],
+      "extracted_json": null,
+      "response": "cancelled"
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.249464+00:00",
+      "visit_id": "V10",
+      "customer": "Deepak Yadav",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Deepak Yadav, main Shramii home service se bol raha hoon. Kal aapke Fridge ki visit 15:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "Fridge thanda nahi kar raha, hospital ke peeche, 3 baje"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 15:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "Fridge thanda nahi kar raha",
+        "landmark": "hospital ke peeche",
+        "preferred_slot": "15:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:08:47.421893+00:00",
+      "visit_id": "V1",
+      "customer": "Priya Sharma",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Priya Sharma, main Shramii home service se bol raha hoon. Kal aapke AC ki visit 09:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "AC cooling nahi kar raha hai, ghar petrol pump ke paas hai, subah 9 baje aa jana"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 09:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "AC cooling nahi kar raha hai",
+        "landmark": "ghar petrol pump ke paas hai",
+        "preferred_slot": "09:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:08:47.548356+00:00",
+      "visit_id": "V2",
+      "customer": "Amit Verma",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Amit Verma, main Shramii home service se bol raha hoon. Kal aapke Fridge ki visit 11:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "Fridge me awaaz aa rahi hai, landmark hai City Mall, 11 baje theek hai"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 11:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "Fridge me awaaz aa rahi hai",
+        "landmark": "landmark hai City Mall",
+        "preferred_slot": "11:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:08:47.663005+00:00",
+      "visit_id": "V3",
+      "customer": "Sunita Devi",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Sunita Devi, main Shramii home service se bol raha hoon. Kal aapke AC ki visit 13:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "agent",
+          "text": "Theek hai, aapki visit cancel kar di gayi hai. Dobara booking ke liye aap kabhi bhi call kar sakte hain."
+        }
+      ],
+      "extracted_json": null,
+      "response": "cancelled"
+    },
+    {
+      "created_at": "2026-12-27T15:08:47.785788+00:00",
+      "visit_id": "V4",
+      "customer": "Rahul Singh",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Rahul Singh, main Shramii home service se bol raha hoon. Kal aapke Washing machine ki visit 09:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "Washing machine ka drum nahi ghoom raha, school ke saamne wala ghar hai, 9 baje"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 09:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "Washing machine ka drum nahi ghoom raha",
+        "landmark": "school ke saamne wala ghar hai",
+        "preferred_slot": "09:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:08:47.943279+00:00",
+      "visit_id": "V5",
+      "customer": "Kavita Patel",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Kavita Patel, main Shramii home service se bol raha hoon. Kal aapke RO purifier ki visit 11:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "RO se paani slow aa raha hai, bus stand ke paas, dopahar 1 baje aa sakte ho"
+        },
+        {
+          "speaker": "agent",
+          "text": "Koi baat nahi, hum visit reschedule kar dete hain. Aapko kaunsa time sahi rahega?"
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 13:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "RO se paani slow aa raha hai",
+        "landmark": "bus stand ke paas",
+        "preferred_slot": "13:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "reschedule"
+    },
+    {
+      "created_at": "2026-12-27T15:08:48.096587+00:00",
+      "visit_id": "V6",
+      "customer": "Mohd Faizan",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Mohd Faizan, main Shramii home service se bol raha hoon. Kal aapke Washing machine ki visit 13:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "agent",
+          "text": "Call ka koi jawab nahi mila. Hum ek baar phir try karenge, aur SMS par bhi details bhej denge."
+        }
+      ],
+      "extracted_json": null,
+      "response": "no_answer"
+    },
+    {
+      "created_at": "2026-12-27T15:08:48.214620+00:00",
+      "visit_id": "V7",
+      "customer": "Anjali Gupta",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Anjali Gupta, main Shramii home service se bol raha hoon. Kal aapke TV ki visit 09:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "TV screen par line aa rahi hai, mandir ke bagal me ghar hai, 9 baje"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 09:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "TV screen par line aa rahi hai",
+        "landmark": "mandir ke bagal me ghar hai",
+        "preferred_slot": "09:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:08:48.372186+00:00",
+      "visit_id": "V8",
+      "customer": "Vikash Kumar",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Vikash Kumar, main Shramii home service se bol raha hoon. Kal aapke Geyser ki visit 11:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "Geyser garam nahi kar raha, railway station ke paas, 11 baje"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 11:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "Geyser garam nahi kar raha",
+        "landmark": "railway station ke paas",
+        "preferred_slot": "11:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    },
+    {
+      "created_at": "2026-12-27T15:08:48.510001+00:00",
+      "visit_id": "V9",
+      "customer": "Neha Joshi",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Neha Joshi, main Shramii home service se bol raha hoon. Kal aapke TV ki visit 13:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "agent",
+          "text": "Theek hai, aapki visit cancel kar di gayi hai. Dobara booking ke liye aap kabhi bhi call kar sakte hain."
+        }
+      ],
+      "extracted_json": null,
+      "response": "cancelled"
+    },
+    {
+      "created_at": "2026-12-27T15:08:48.660963+00:00",
+      "visit_id": "V10",
+      "customer": "Deepak Yadav",
+      "transcript": [
+        {
+          "speaker": "agent",
+          "text": "Namaste Deepak Yadav, main Shramii home service se bol raha hoon. Kal aapke Fridge ki visit 15:00 baje booked hai. Confirm karne ke liye 1 dabayein, cancel ke liye 2, reschedule ke liye 3."
+        },
+        {
+          "speaker": "customer",
+          "text": "Fridge thanda nahi kar raha, hospital ke peeche, 3 baje"
+        },
+        {
+          "speaker": "agent",
+          "text": "Dhanyavaad, aapki visit confirm ho gayi hai. Ab kuch details bata dijiye taaki technician taiyaar hokar aaye."
+        },
+        {
+          "speaker": "agent",
+          "text": "Bahut badhiya. Kal 15:00 baje technician aa jayega. Visit se pehle ek SMS bhi aa jayega. Dhanyavaad!"
+        }
+      ],
+      "extracted_json": {
+        "appliance_problem": "Fridge thanda nahi kar raha",
+        "landmark": "hospital ke peeche",
+        "preferred_slot": "15:00",
+        "intent": "confirm",
+        "urgent": false,
+        "do_not_call": false,
+        "unclear": false
+      },
+      "response": "confirmed"
+    }
+  ],
+  "decision_logs": [
+    {
+      "created_at": "2026-12-27T15:07:49.001882+00:00",
+      "visit_id": "V1",
+      "customer": "Priya Sharma",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.042813+00:00",
+      "visit_id": "V2",
+      "customer": "Amit Verma",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.083346+00:00",
+      "visit_id": "V3",
+      "customer": "Sunita Devi",
+      "response": "cancelled",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.127154+00:00",
+      "visit_id": "V4",
+      "customer": "Rahul Singh",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.168226+00:00",
+      "visit_id": "V5",
+      "customer": "Kavita Patel",
+      "response": "reschedule",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.208720+00:00",
+      "visit_id": "V6",
+      "customer": "Mohd Faizan",
+      "response": "no_answer",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.249184+00:00",
+      "visit_id": "V7",
+      "customer": "Anjali Gupta",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.289796+00:00",
+      "visit_id": "V8",
+      "customer": "Vikash Kumar",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.332035+00:00",
+      "visit_id": "V9",
+      "customer": "Neha Joshi",
+      "response": "cancelled",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:07:49.376115+00:00",
+      "visit_id": "V10",
+      "customer": "Deepak Yadav",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:15.875931+00:00",
+      "visit_id": "V1",
+      "customer": "Priya Sharma",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:15.918978+00:00",
+      "visit_id": "V2",
+      "customer": "Amit Verma",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:15.960980+00:00",
+      "visit_id": "V3",
+      "customer": "Sunita Devi",
+      "response": "cancelled",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.002704+00:00",
+      "visit_id": "V4",
+      "customer": "Rahul Singh",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.043169+00:00",
+      "visit_id": "V5",
+      "customer": "Kavita Patel",
+      "response": "reschedule",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.084500+00:00",
+      "visit_id": "V6",
+      "customer": "Mohd Faizan",
+      "response": "no_answer",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.126764+00:00",
+      "visit_id": "V7",
+      "customer": "Anjali Gupta",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.168944+00:00",
+      "visit_id": "V8",
+      "customer": "Vikash Kumar",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.209690+00:00",
+      "visit_id": "V9",
+      "customer": "Neha Joshi",
+      "response": "cancelled",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:16.250183+00:00",
+      "visit_id": "V10",
+      "customer": "Deepak Yadav",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:47.423019+00:00",
+      "visit_id": "V1",
+      "customer": "Priya Sharma",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:47.549370+00:00",
+      "visit_id": "V2",
+      "customer": "Amit Verma",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:47.663984+00:00",
+      "visit_id": "V3",
+      "customer": "Sunita Devi",
+      "response": "cancelled",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:47.786819+00:00",
+      "visit_id": "V4",
+      "customer": "Rahul Singh",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:47.944296+00:00",
+      "visit_id": "V5",
+      "customer": "Kavita Patel",
+      "response": "reschedule",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:48.097669+00:00",
+      "visit_id": "V6",
+      "customer": "Mohd Faizan",
+      "response": "no_answer",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:48.215681+00:00",
+      "visit_id": "V7",
+      "customer": "Anjali Gupta",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:48.373279+00:00",
+      "visit_id": "V8",
+      "customer": "Vikash Kumar",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:48.511281+00:00",
+      "visit_id": "V9",
+      "customer": "Neha Joshi",
+      "response": "cancelled",
+      "sent_to_human": false,
+      "human_reason": ""
+    },
+    {
+      "created_at": "2026-12-27T15:08:48.662055+00:00",
+      "visit_id": "V10",
+      "customer": "Deepak Yadav",
+      "response": "confirmed",
+      "sent_to_human": false,
+      "human_reason": ""
+    }
+  ]
+}

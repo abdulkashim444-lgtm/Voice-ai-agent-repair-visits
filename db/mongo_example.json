@@ -1,0 +1,21 @@
+{
+  "collection": "call_transcripts",
+  "document": {
+    "visit_id": "V1",
+    "customer": "Priya Sharma",
+    "transcript": [
+      {"speaker": "agent", "text": "Namaste Priya Sharma, kal aapke AC ki visit 09:00 baje booked hai. Confirm ke liye 1, cancel ke liye 2, reschedule ke liye 3 dabayein."},
+      {"speaker": "customer", "text": "AC cooling nahi kar raha hai, ghar petrol pump ke paas hai, subah 9 baje aa jana"}
+    ],
+    "extracted_json": {
+      "appliance_problem": "AC cooling nahi kar raha hai",
+      "landmark": "ghar petrol pump ke paas hai",
+      "preferred_slot": "09:00",
+      "intent": "confirm",
+      "urgent": false,
+      "do_not_call": false,
+      "unclear": false
+    },
+    "response": "confirmed"
+  }
+}
